@@ -34,14 +34,11 @@ graph TB
 
 ### 1. Configure environment variables
 
-Export your AWS credentials and configuration:
+Copy the sample file and fill in your values:
 
 ```bash
-export AWS_ACCESS_KEY_ID="your-access-key"
-export AWS_SECRET_ACCESS_KEY="your-secret-key"
-export TF_VAR_postgres_db_password="YourStr0ng!Pass"
-export TF_VAR_s3_bucket_name="ducklake-changeme"
-# export TF_VAR_region="eu-central-1"  # default
+cp .env.sample .env
+source .env
 ```
 
 ### 2. Initialize OpenTofu
